@@ -1068,7 +1068,11 @@ ul {
 /* ---------- footer ---------- */
 
 .site-footer {
-  background: #0a0a0a url(p02.webp) center / cover no-repeat;
+  background-color: #0a0a0a;
+  background-image: linear-gradient(rgba(10, 10, 10, 0.55), rgba(10, 10, 10, 0.55)), url(p02.webp);
+  background-position: center, center;
+  background-size: cover, cover;
+  background-repeat: no-repeat, no-repeat;
   color: rgba(248, 243, 231, 0.72);
   padding-block: clamp(48px, 6vw, 76px) 28px;
   font-size: 0.925rem;
